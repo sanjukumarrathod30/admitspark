@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: admitspark-portal
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
